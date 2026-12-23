@@ -1,0 +1,62 @@
+[
+  {
+    "word": "cat",
+    "ipa": "/kæt/",
+    "meaning": "猫"
+  },
+  {
+    "word": "dog",
+    "ipa": "/dɒɡ/",
+    "meaning": "狗"
+  },
+  {
+    "word": "sun",
+    "ipa": "/sʌn/",
+    "meaning": "太阳"
+  },
+  {
+    "word": "book",
+    "ipa": "/bʊk/",
+    "meaning": "书"
+  },
+  {
+    "word": "fish",
+    "ipa": "/fɪʃ/",
+    "meaning": "鱼"
+  },
+  {
+    "word": "apple",
+    "ipa": "/ˈæpəl/",
+    "meaning": "苹果"
+  },
+  {
+    "word": "tree",
+    "ipa": "/triː/",
+    "meaning": "树"
+  },
+  {
+    "word": "moon",
+    "ipa": "/muːn/",
+    "meaning": "月亮"
+  },
+  {
+    "word": "bird",
+    "ipa": "/bɜːd/",
+    "meaning": "鸟"
+  },
+  {
+    "word": "rain",
+    "ipa": "/reɪn/",
+    "meaning": "雨"
+  },
+  {
+    "word": "I like apples.",
+    "ipa": "/aɪ laɪk ˈæpəlz/",
+    "meaning": "我喜欢苹果。"
+  },
+  {
+    "word": "The cat is sleeping.",
+    "ipa": "/ðə kæt ɪz ˈsliːpɪŋ/",
+    "meaning": "猫正在睡觉。"
+  }
+]
